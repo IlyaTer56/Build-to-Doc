@@ -9,9 +9,11 @@ __pycache__/
 /work/
 
 # Example feature document, evidence, screenshots and older delivery packages
-# Keep the current distributable skill in the repository.
-/reports/*
-!/reports/feature-reverse.skill
+/reports/
+
+# Keep only the distributable skill in dist.
+/dist/*
+!/dist/feature-reverse.skill
 
 # Input game builds and recordings (case-insensitive extensions)
 *.[aA][pP][kK]

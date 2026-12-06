@@ -1,9 +1,9 @@
 ---
-name: "feature-doc"
+name: "feature-reverse"
 description: "Разобрать игровую фичу по билду, видео и скриншотам и создать фича-документ. Вести пользователя от команды «старт» или «как пользоваться этим инструментом?» в контексте этого скилла до готового документа, самостоятельно выполняя техническую работу. Также редактировать существующие фича-доки."
 ---
 
-# Feature Doc Skill
+# Feature Reverse
 
 This skill produces production-quality feature documents (.docx) for game features, and suggests edits to existing ones.
 Документ описывает фичу после исследования билда и служит референсом для адаптации.
