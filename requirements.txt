@@ -1,0 +1,7 @@
+UnityPy==1.23.0
+numpy>=1.24
+pyaxmlparser>=0.3
+cryptography>=43
+capstone>=5,<6
+imageio-ffmpeg>=0.6
+Pillow>=10

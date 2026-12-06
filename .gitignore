@@ -1,0 +1,27 @@
+# Local Python environment and bytecode
+.venv/
+__pycache__/
+*.pyc
+
+# Generated analysis data and downloaded tools
+/cache/
+/tools/
+/work/
+
+# Example feature document, evidence, screenshots and older delivery packages
+# Keep the current distributable skill in the repository.
+/reports/*
+!/reports/feature-reverse.skill
+
+# Input game builds and recordings (case-insensitive extensions)
+*.[aA][pP][kK]
+*.[xX][aA][pP][kK]
+*.[aA][pP][kK][sS]
+*.[aA][pP][kK][mM]
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.[mM][kK][vV]
+*.[aA][vV][iI]
+*.[wW][eE][bB][mM]
+*.[mM]4[vV]
+*.[wW][mM][vV]
