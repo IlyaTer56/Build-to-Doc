@@ -13,7 +13,7 @@ __pycache__/
 
 # Keep only the distributable skill in dist.
 /dist/*
-!/dist/feature-reverse.skill
+!/dist/build-to-doc.skill
 
 # Input game builds and recordings (case-insensitive extensions)
 *.[aA][pP][kK]
